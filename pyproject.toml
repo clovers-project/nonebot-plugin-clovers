@@ -31,5 +31,6 @@ include = ["/nonebot_plugin_clovers"]
 
 [dependency-groups]
 dev = ["nonebot2[httpx,websockets]>=2.5.0"]
-# clovers = { path = "../clovers", editable = true }
-# clovers-client = { path = "../clovers-client", editable = true }
+
+[tool.uv.sources]
+clovers = { path = "D:/CLOVERS/clovers", editable = true }
